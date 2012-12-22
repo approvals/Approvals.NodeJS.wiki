@@ -1,3 +1,4 @@
+Approvals integration for the [Mocha test runner](http://visionmedia.github.com/mocha/)
 
 ## Quick start.
 ```javascript
