@@ -1,9 +1,9 @@
 Welcome to the Approvals.NodeJS wiki!
 
-## Test Frameworks Supported
+## Test Frameworks
 - [[Mocha]]
 
-## Diff tools supported
+## Diff Tools
 - git diff (console diff)
 - p4merge
 - tortise merge
