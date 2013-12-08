@@ -2,6 +2,7 @@ Welcome to the Approvals.NodeJS wiki!
 
 ## Test Frameworks
 - [[Mocha]]
+- [[Jasmine]]
 
 ## Diff Tools
 - git diff (console diff)
