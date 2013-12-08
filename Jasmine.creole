@@ -1,23 +1,22 @@
 Approvals integration for the [Jasmine test runner](http://pivotal.github.io/jasmine/)
 
-Quick start
-===========
 
+## Quick start.
 ```javascript
 require('Approvals').jasmine(__dirname);
 
 describe('With a Jasmine describe', function () {
 	it('should be able to use Approvals', function () {
+
 		var data = "Hello World!";
+
 		// Call the Approvals verify with some data.
 		this.verify(data);
 	});
 });
 ```
 
-Same as above with some comments
-================================
-
+## Same as above with some comments.
 ```javascript
 // What's the purpose of this?
 // We're invoking a jasmine BeforeEach(...) and adding an approvals
@@ -26,6 +25,7 @@ require('Approvals').jasmine(__dirname);
 
 describe('With a Jasmine describe', function () {
 	it('should be able to use Approvals', function () {
+
 		var data = "Hello World!";
 
 		// Now you can call the 'verify' function we 
@@ -35,5 +35,4 @@ describe('With a Jasmine describe', function () {
 });
 ```
 
-Happy Testing!
-==============
+### Happy Testing!
