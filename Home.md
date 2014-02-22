@@ -9,3 +9,7 @@ Welcome to the Approvals.NodeJS wiki!
 - p4merge
 - tortise merge
 - Visual Studio Diff tool (Windows only)
+
+## Customizations
+
+- [[Custom Reporter]]
