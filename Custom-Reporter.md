@@ -1,4 +1,3 @@
-
 # What is a Reporter?
 
 When a verification fails (or when your `*.received.txt` file does not exactly equal the `*.approved.txt`) we throw an exception within the test to fail the test. But before we throw the exception we call `report(...)` on a reporter.
@@ -8,8 +7,6 @@ Examples of some reporters:
 - gitdiff (runs a diff of the approved/received through `git diff`)
 - opendiff (compares approved/received files in p4merge)
 - donothing (does nothing :))
-
-#What if I want a custom diff reporter?
 
 ## How do I create a custom diff reporter?
 
