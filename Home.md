@@ -8,6 +8,8 @@ Welcome to the Approvals.NodeJS wiki!
 - git diff (console diff)
 - p4merge
 - tortise merge
+- beyond compare
+- opendiff
 - Visual Studio Diff tool (Windows only)
 
 ## Customizations
