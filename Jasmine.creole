@@ -2,6 +2,7 @@ Approvals integration for the [Jasmine test runner](http://pivotal.github.io/jas
 
 
 ## Quick start.
+
 ```javascript
 require('Approvals').jasmine(__dirname);
 
@@ -17,6 +18,7 @@ describe('With a Jasmine describe', function () {
 ```
 
 ## Same as above with some comments.
+
 ```javascript
 // What's the purpose of this?
 // We're invoking a jasmine BeforeEach(...) and adding an approvals
