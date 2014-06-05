@@ -4,7 +4,7 @@ Welcome to the Approvals.NodeJS wiki!
 - [[Mocha]]
 - [[Jasmine]]
 
-## Diff Tools
+## Supported Diff Tools
 
 | Program        | Windows           | Mac/Linux  |
 | ------------- |:-------------:| -----:|
