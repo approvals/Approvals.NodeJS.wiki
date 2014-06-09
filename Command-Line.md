@@ -7,7 +7,7 @@ I've always wanted the ability to step up a command line output and run an appro
 
 # Usage
 
-Usage: approvals testName
+`approvals testName`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[--reporter difftool]** : supports multiple EX: `--reporter opendiff --reporter gitdiff`
 
@@ -19,4 +19,14 @@ Usage: approvals testName
 
 # Examples
 
+## Simple hello world
+
+    echo 'Hello World!' | approvals helloWorldTest
+
+## Specify diff reporter (great for C.I.)
+
     echo 'Hello World!' | approvals helloWorldTest --reporter gitdiff
+
+## Multiple diff reporters
+
+    echo 'Hello World!' | approvals helloWorldTest --reporter gitdiff --reporter p4merge
