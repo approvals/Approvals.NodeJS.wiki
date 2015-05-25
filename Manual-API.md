@@ -8,7 +8,7 @@ approvals.verify(
     dirName,      // Directory to place the approved.txt file
     testName,     // name of the tests (used to generate the 'testName.approved.txt' file name
     data,         // string of data that we will be approving
-    reporters     // Optional: array of reporters ex: ["gitdiff", "p4merge"]
+    config        // Optional: override any configuration defined in https://github.com/approvals/Approvals.NodeJS#config-overriding EX: array of reporters ["gitdiff", "p4merge"]
 )
 ```
 
