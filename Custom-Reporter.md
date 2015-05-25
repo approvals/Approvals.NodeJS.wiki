@@ -42,7 +42,7 @@ Given the above reporter, there are now 2 ways to use it.
     describe('When running some tests', function () {
         it('should be able to use Approvals', function () {
             var data = "Hello World!";
-            this.verify(data, new MyCustomReporter());
+            this.verify(data, { reporters: [new MyCustomReporter()], 'gitdiff', 'opendiff' });
         });
     });
     ```
