@@ -3,7 +3,6 @@ Welcome to the Approvals.NodeJS wiki!
 ## Test Frameworks
 - [[Mocha]]
 - [[Jasmine]]
-- [[Manual API]]
 
 ## Customizations
 
